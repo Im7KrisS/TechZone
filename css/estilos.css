@@ -1,0 +1,1530 @@
+/* ========================================
+   TECHZONE - ESTILOS GENERALES
+======================================== */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --negro: #0A0A0A;
+    --negro-secundario: #111111;
+    --morado-oscuro: #2A0050;
+    --morado-neon: #A855F7;
+    --morado-brillante: #C026D3;
+    --blanco: #FFFFFF;
+    --gris: #BDBDBD;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(
+        180deg,
+        #0A0A0A,
+        #140022,
+        #1A0033
+    );
+    color: var(--blanco);
+    overflow-x: hidden;
+}
+
+/* ========================================
+   NAVBAR
+======================================== */
+
+.navbar{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 8%;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    z-index: 1000;
+
+    backdrop-filter: blur(12px);
+
+    background: rgba(0,0,0,.35);
+
+    border-bottom: 1px solid rgba(255,255,255,.08);
+}
+
+.logo h1{
+    font-family: 'Orbitron', sans-serif;
+    color: var(--morado-neon);
+
+    font-size: 2rem;
+
+    text-shadow:
+    0 0 10px var(--morado-neon),
+    0 0 20px var(--morado-neon);
+}
+
+.menu{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.menu a{
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+
+    transition: .3s;
+}
+
+.menu a:hover,
+.menu .activo{
+    color: var(--morado-neon);
+
+    text-shadow:
+    0 0 10px var(--morado-neon);
+}
+
+/* ========================================
+   HERO
+======================================== */
+
+.hero{
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 120px 10% 80px;
+}
+
+.hero-contenido{
+    max-width: 900px;
+}
+
+.hero h2{
+    font-family: 'Orbitron', sans-serif;
+
+    font-size: 4rem;
+
+    margin-bottom: 20px;
+
+    text-shadow:
+    0 0 15px var(--morado-neon),
+    0 0 30px var(--morado-neon);
+}
+
+.hero p{
+    font-size: 1.2rem;
+    color: var(--gris);
+
+    margin-bottom: 40px;
+}
+
+/* ========================================
+   BOTONES
+======================================== */
+
+.hero-botones{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.btn-principal,
+.btn-secundario{
+
+    padding: 15px 35px;
+
+    border-radius: 10px;
+
+    text-decoration: none;
+
+    font-weight: 600;
+
+    transition: .4s;
+}
+
+.btn-principal{
+
+    background: var(--morado-neon);
+    color: white;
+
+    box-shadow:
+    0 0 20px var(--morado-neon);
+}
+
+.btn-principal:hover{
+
+    transform: translateY(-5px);
+
+    box-shadow:
+    0 0 30px var(--morado-neon),
+    0 0 60px var(--morado-neon);
+}
+
+.btn-secundario{
+
+    border: 2px solid var(--morado-neon);
+    color: var(--morado-neon);
+}
+
+.btn-secundario:hover{
+
+    background: var(--morado-neon);
+    color: white;
+}
+
+/* ========================================
+   TITULOS
+======================================== */
+
+.titulo-seccion{
+
+    text-align: center;
+
+    font-family: 'Orbitron', sans-serif;
+
+    font-size: 2.5rem;
+
+    margin-bottom: 60px;
+
+    color: white;
+}
+
+/* ========================================
+   BENEFICIOS
+======================================== */
+
+.beneficios{
+
+    padding: 100px 10%;
+}
+
+.contenedor-beneficios{
+
+    display: grid;
+
+    grid-template-columns:
+    repeat(auto-fit, minmax(250px,1fr));
+
+    gap: 30px;
+}
+
+.beneficio{
+
+    background: rgba(255,255,255,.04);
+
+    padding: 40px 25px;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    transition: .4s;
+
+    border: 1px solid rgba(255,255,255,.08);
+}
+
+.beneficio:hover{
+
+    transform: translateY(-10px);
+
+    border-color: var(--morado-neon);
+
+    box-shadow:
+    0 0 20px rgba(168,85,247,.4);
+}
+
+.beneficio i{
+
+    font-size: 3rem;
+
+    color: var(--morado-neon);
+
+    margin-bottom: 20px;
+}
+
+.beneficio h3{
+
+    margin-bottom: 15px;
+}
+
+.beneficio p{
+
+    color: var(--gris);
+}
+
+/* ========================================
+   PRODUCTOS DESTACADOS
+======================================== */
+
+.destacados{
+
+    padding: 100px 10%;
+}
+
+.productos-grid{
+
+    display: grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap: 30px;
+}
+
+.producto-card{
+
+    background: rgba(255,255,255,.04);
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    transition: .4s;
+
+    border: 1px solid rgba(255,255,255,.08);
+}
+
+.producto-card:hover{
+
+    transform: translateY(-10px);
+
+    box-shadow:
+    0 0 25px rgba(168,85,247,.5);
+}
+
+.producto-card img{
+
+    width: 100%;
+    height: 220px;
+
+    object-fit: cover;
+}
+
+.producto-card h3{
+
+    padding: 20px 20px 10px;
+}
+
+.producto-card p{
+
+    padding: 0 20px;
+    color: var(--gris);
+}
+
+.precio{
+
+    display: block;
+
+    padding: 20px;
+
+    color: var(--morado-neon);
+
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+/* ========================================
+   CTA
+======================================== */
+
+.cta{
+
+    padding: 120px 10%;
+
+    text-align: center;
+}
+
+.cta-contenido{
+
+    background: linear-gradient(
+        135deg,
+        var(--morado-oscuro),
+        var(--morado-brillante)
+    );
+
+    border-radius: 25px;
+
+    padding: 70px 30px;
+}
+
+.cta h2{
+
+    font-family: 'Orbitron';
+
+    font-size: 2.5rem;
+
+    margin-bottom: 20px;
+}
+
+.cta p{
+
+    margin-bottom: 30px;
+}
+
+/* ========================================
+   FOOTER
+======================================== */
+
+footer{
+
+    background: #050505;
+
+    padding-top: 60px;
+}
+
+.footer-contenido{
+
+    width: 90%;
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap: 40px;
+
+    padding-bottom: 40px;
+}
+
+.footer-logo h2{
+
+    color: var(--morado-neon);
+
+    font-family: 'Orbitron';
+}
+
+.footer-contacto p{
+
+    margin-top: 10px;
+}
+
+.footer-redes a{
+
+    color: white;
+
+    margin-right: 15px;
+
+    font-size: 1.4rem;
+
+    transition: .3s;
+}
+
+.footer-redes a:hover{
+
+    color: var(--morado-neon);
+}
+
+.footer-copy{
+
+    border-top: 1px solid rgba(255,255,255,.08);
+
+    text-align: center;
+
+    padding: 20px;
+
+    color: var(--gris);
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media(max-width:768px){
+
+    .navbar{
+
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .menu{
+
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h2{
+
+        font-size: 2.5rem;
+    }
+
+    .titulo-seccion{
+
+        font-size: 2rem;
+    }
+
+    .cta h2{
+
+        font-size: 2rem;
+    }
+}
+
+.hero{
+    position: relative;
+    overflow: hidden;
+    min-height: 100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.video-fondo{
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    z-index:-2;
+}
+
+.overlay{
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,.75),
+        rgba(20,0,40,.85)
+    );
+
+    z-index:-1;
+}
+/* Glow inferior permanente */
+
+body::after{
+    content: "";
+
+    position: fixed;
+
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 8px;
+
+    background: #A855F7;
+
+    box-shadow:
+        0 0 10px #A855F7,
+        0 0 20px #A855F7,
+        0 0 40px #A855F7,
+        0 0 80px #A855F7;
+
+    z-index: 9999;
+
+    pointer-events: none;
+}
+
+@keyframes glowMove{
+    0%{
+        filter: hue-rotate(0deg);
+    }
+
+    100%{
+        filter: hue-rotate(30deg);
+    }
+}
+
+body::after{
+    animation: glowMove 3s infinite alternate;
+}
+
+@keyframes pulseLogo{
+    0%{
+        text-shadow:
+        0 0 10px #A855F7;
+    }
+
+    100%{
+        text-shadow:
+        0 0 30px #A855F7,
+        0 0 60px #C026D3;
+    }
+}
+
+.logo h1{
+    animation: pulseLogo 2s infinite alternate;
+}
+
+body::before{
+    content:"";
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:2px;
+
+    background:linear-gradient(
+        90deg,
+        transparent,
+        #A855F7,
+        #C026D3,
+        transparent
+    );
+
+    z-index:9999;
+}
+
+#particles-js{
+    position: fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    z-index:-3;
+
+    pointer-events:none;
+}
+
+.cursor-light{
+
+    position: fixed;
+
+    width: 500px;
+    height: 500px;
+
+    border-radius: 50%;
+
+    pointer-events: none;
+
+    background:
+    radial-gradient(
+        circle,
+        rgba(168,85,247,.25) 0%,
+        rgba(168,85,247,.10) 40%,
+        transparent 70%
+    );
+
+    transform:
+    translate(-50%, -50%);
+
+    z-index: 1;
+
+    transition:
+    transform .05s linear;
+}
+
+/* ==========================
+   OFERTAS DESLIZANTES
+========================== */
+
+.ofertas{
+
+    position: relative;
+
+    margin-top: -80px;
+
+    z-index: 50;
+
+    overflow: hidden;
+
+    padding: 30px 0;
+
+    background:
+    linear-gradient(
+        to bottom,
+        transparent,
+        rgba(15,0,30,.95)
+    );
+}
+
+.ofertas-track{
+
+    display: flex;
+
+    gap: 25px;
+
+    width: max-content;
+
+    animation: scrollOfertas 25s linear infinite;
+}
+
+.oferta-card{
+
+    min-width: 280px;
+
+    background: rgba(255,255,255,.04);
+
+    backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(168,85,247,.3);
+
+    border-radius: 20px;
+
+    padding: 20px;
+
+    text-align: center;
+
+    transition: .3s;
+}
+
+.oferta-card:hover{
+
+    transform: translateY(-10px);
+
+    box-shadow:
+    0 0 25px rgba(168,85,247,.5);
+}
+
+.oferta-card img{
+
+    width: 180px;
+    height: 120px;
+
+    object-fit: contain;
+}
+
+.oferta-card h3{
+
+    margin-top: 10px;
+
+    color: white;
+}
+
+.oferta-card span{
+
+    display: block;
+
+    margin-top: 10px;
+
+    font-size: 1.3rem;
+
+    color: #A855F7;
+
+    font-weight: bold;
+}
+
+@keyframes scrollOfertas{
+
+    from{
+        transform: translateX(0);
+    }
+
+    to{
+        transform: translateX(-50%);
+    }
+}
+
+.ofertas::before,
+.ofertas::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    width:100%;
+    height:2px;
+
+    background:linear-gradient(
+        90deg,
+        transparent,
+        #A855F7,
+        transparent
+    );
+}
+
+.ofertas::before{
+    top:0;
+}
+
+.ofertas::after{
+    bottom:0;
+}
+
+.ofertas-track:hover{
+    animation-play-state: paused;
+}
+
+.ofertas{
+    overflow: hidden;
+    width: 100%;
+}
+
+.ofertas-track{
+    display: flex;
+    gap: 25px;
+    width: max-content;
+
+    animation: scrollInfinito 20s linear infinite;
+}
+
+@keyframes scrollInfinito{
+
+    from{
+        transform: translateX(0);
+    }
+
+    to{
+        transform: translateX(-50%);
+    }
+}
+
+/* ==========================
+   HERO PRODUCTOS
+========================== */
+
+.productos-hero{
+
+    min-height: 45vh;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    padding-top:120px;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,.75),
+        rgba(20,0,40,.85)
+    ),
+    url("../img/banner-productos.jpg");
+
+    background-size:cover;
+    background-position:center;
+}
+
+.productos-hero h1{
+
+    font-family:'Orbitron';
+
+    font-size:4rem;
+
+    margin-bottom:15px;
+
+    text-shadow:
+    0 0 15px #A855F7,
+    0 0 35px #A855F7;
+}
+
+.productos-hero p{
+
+    font-size:1.2rem;
+
+    color:#BDBDBD;
+}
+
+/* ==========================
+   BUSCADOR
+========================== */
+
+.buscador{
+
+    display:flex;
+
+    justify-content:center;
+
+    margin-top:50px;
+}
+
+.buscador input{
+
+    width:600px;
+
+    max-width:90%;
+
+    padding:18px 25px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:15px;
+
+    background:
+    rgba(255,255,255,.05);
+
+    color:white;
+
+    font-size:1rem;
+
+    backdrop-filter:blur(10px);
+
+    border:1px solid rgba(168,85,247,.3);
+
+    transition:.3s;
+}
+
+.buscador input:focus{
+
+    box-shadow:
+    0 0 20px rgba(168,85,247,.5);
+}
+
+/* ==========================
+   FILTROS
+========================== */
+
+.filtros{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+    margin:40px 0;
+}
+
+.filtro{
+
+    padding:12px 25px;
+
+    border:none;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    color:white;
+
+    background:
+    rgba(255,255,255,.05);
+
+    border:1px solid rgba(168,85,247,.3);
+
+    transition:.3s;
+}
+
+.filtro:hover{
+
+    background:#A855F7;
+
+    box-shadow:
+    0 0 20px #A855F7;
+}
+
+.filtro.activo{
+
+    background:#A855F7;
+}
+
+/* ==========================
+   CATALOGO
+========================== */
+
+.catalogo{
+
+    width:90%;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:35px;
+
+    padding-bottom:100px;
+}
+
+/* ==========================
+   PRODUCTO
+========================== */
+
+.producto{
+
+    background:
+    rgba(255,255,255,.04);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    border:1px solid rgba(168,85,247,.2);
+
+    transition:.4s;
+
+    text-align:center;
+
+    padding:25px;
+}
+
+.producto:hover{
+
+    transform:
+    translateY(-12px);
+
+    box-shadow:
+    0 0 30px rgba(168,85,247,.4);
+}
+
+.producto img{
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:contain;
+
+    margin-bottom:15px;
+
+    transition:.4s;
+}
+
+.producto:hover img{
+
+    transform:scale(1.08);
+}
+
+.producto h3{
+
+    margin-bottom:10px;
+
+    font-size:1.3rem;
+}
+
+.producto p{
+
+    color:#BDBDBD;
+
+    margin-bottom:15px;
+}
+
+.producto span{
+
+    display:block;
+
+    font-size:1.6rem;
+
+    color:#A855F7;
+
+    font-weight:bold;
+
+    margin-bottom:20px;
+}
+
+.producto button{
+
+    width:100%;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#A855F7;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.producto button:hover{
+
+    box-shadow:
+    0 0 25px #A855F7;
+
+    transform:
+    translateY(-3px);
+}
+
+/* ========================================
+   RECURSOS
+======================================== */
+
+.recursos-hero{
+
+    min-height:40vh;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    padding-top:120px;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,.75),
+        rgba(20,0,40,.85)
+    ),
+    url("../img/recursos-banner.jpg");
+
+    background-size:cover;
+    background-position:center;
+}
+
+.recursos-hero h1{
+
+    font-family:'Orbitron';
+
+    font-size:4rem;
+
+    text-shadow:
+    0 0 15px #A855F7,
+    0 0 35px #A855F7;
+}
+
+.recursos-hero p{
+
+    margin-top:15px;
+
+    color:#BDBDBD;
+
+    font-size:1.1rem;
+}
+
+.faq{
+
+    width:90%;
+
+    max-width:1000px;
+
+    margin:80px auto;
+}
+
+.faq-container{
+
+    display:flex;
+    flex-direction:column;
+
+    gap:20px;
+}
+
+.faq-item{
+
+    background:
+    rgba(255,255,255,.04);
+
+    backdrop-filter:blur(10px);
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    border:1px solid rgba(168,85,247,.25);
+}
+
+.faq-question{
+
+    width:100%;
+
+    padding:25px;
+
+    background:none;
+
+    border:none;
+
+    color:white;
+
+    text-align:left;
+
+    cursor:pointer;
+
+    font-size:1.1rem;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.faq-question:hover{
+
+    color:#A855F7;
+}
+
+.faq-answer{
+
+    max-height:0;
+
+    overflow:hidden;
+
+    transition:max-height .4s ease;
+
+    background:
+    rgba(0,0,0,.2);
+}
+
+.faq-answer p{
+
+    padding:20px 25px;
+
+    color:#BDBDBD;
+
+    line-height:1.8;
+}
+
+const preguntas =
+document.querySelectorAll(".faq-question");
+
+preguntas.forEach(pregunta => {
+
+    pregunta.addEventListener("click", () => {
+
+        const respuesta =
+        pregunta.nextElementSibling;
+
+        if(respuesta.style.maxHeight){
+
+            respuesta.style.maxHeight = null;
+
+        }else{
+
+            respuesta.style.maxHeight =
+            respuesta.scrollHeight + "px";
+
+        }
+
+    });
+
+});
+
+/* ========================================
+   REGISTRO
+======================================== */
+
+.registro-container{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    padding:140px 20px 80px;
+}
+
+.registro-card{
+
+    width:100%;
+    max-width:550px;
+
+    background:
+    rgba(255,255,255,.04);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(168,85,247,.25);
+
+    border-radius:25px;
+
+    padding:40px;
+
+    text-align:center;
+
+    box-shadow:
+    0 0 30px rgba(168,85,247,.15);
+}
+
+.registro-card h1{
+
+    font-family:'Orbitron';
+
+    margin-bottom:15px;
+
+    text-shadow:
+    0 0 15px #A855F7;
+}
+
+.registro-card p{
+
+    color:#BDBDBD;
+
+    margin-bottom:30px;
+}
+
+.input-group{
+
+    margin-bottom:20px;
+}
+
+.input-group input{
+
+    width:100%;
+
+    padding:15px 20px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:12px;
+
+    background:
+    rgba(255,255,255,.05);
+
+    color:white;
+
+    font-size:1rem;
+
+    border:1px solid rgba(168,85,247,.2);
+
+    transition:.3s;
+}
+
+.input-group input:focus{
+
+    border-color:#A855F7;
+
+    box-shadow:
+    0 0 15px rgba(168,85,247,.4);
+}
+
+.registro-card button{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#A855F7;
+
+    color:white;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.registro-card button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 0 25px #A855F7;
+}
+
+#mensajeRegistro{
+
+    margin-top:20px;
+
+    font-weight:bold;
+}
+
+/* ========================================
+   CONTACTO
+======================================== */
+
+.contacto-hero{
+
+    min-height:40vh;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    padding-top:120px;
+}
+
+.contacto-hero h1{
+
+    font-family:'Orbitron';
+
+    font-size:4rem;
+
+    text-shadow:
+    0 0 15px #A855F7,
+    0 0 35px #A855F7;
+}
+
+.contacto-hero p{
+
+    margin-top:15px;
+
+    color:#BDBDBD;
+}
+
+.contacto-container{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:80px auto;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(400px,1fr));
+
+    gap:40px;
+}
+
+.info-contacto,
+.formulario-contacto{
+
+    background:
+    rgba(255,255,255,.04);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:25px;
+
+    padding:40px;
+
+    border:1px solid rgba(168,85,247,.2);
+
+    box-shadow:
+    0 0 25px rgba(168,85,247,.1);
+}
+
+.info-contacto h2,
+.formulario-contacto h2{
+
+    margin-bottom:30px;
+
+    font-family:'Orbitron';
+}
+
+.contacto-item{
+
+    display:flex;
+
+    gap:20px;
+
+    margin-bottom:30px;
+}
+
+.contacto-item i{
+
+    font-size:2rem;
+
+    color:#A855F7;
+
+    min-width:40px;
+}
+
+.contacto-item h3{
+
+    margin-bottom:5px;
+}
+
+.contacto-item p{
+
+    color:#BDBDBD;
+}
+
+.formulario-contacto form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+}
+
+.formulario-contacto input,
+.formulario-contacto textarea{
+
+    padding:15px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:12px;
+
+    background:
+    rgba(255,255,255,.05);
+
+    color:white;
+
+    border:1px solid rgba(168,85,247,.2);
+
+    transition:.3s;
+}
+
+.formulario-contacto input:focus,
+.formulario-contacto textarea:focus{
+
+    border-color:#A855F7;
+
+    box-shadow:
+    0 0 15px rgba(168,85,247,.4);
+}
+
+.formulario-contacto button{
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#A855F7;
+
+    color:white;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.formulario-contacto button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 0 25px #A855F7;
+}
+
+#mensajeContactoEstado{
+
+    margin-top:20px;
+
+    font-weight:bold;
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Registro | TechZone</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <h1>TECHZONE</h1>
+        </div>
+
+        <ul class="menu">
+
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="recursos.html">Recursos</a></li>
+            <li><a href="registro.html" class="activo">Registro</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+<section class="registro-container">
+
+    <div class="registro-card">
+
+        <h1>Crear Cuenta</h1>
+
+        <p>
+            Únete a la comunidad TechZone y accede a las mejores ofertas gamer.
+        </p>
+
+        <form id="formRegistro">
+
+            <div class="input-group">
+                <input type="text" id="nombre" placeholder="Nombre">
+            </div>
+
+            <div class="input-group">
+                <input type="text" id="apellidos" placeholder="Apellidos">
+            </div>
+
+            <div class="input-group">
+                <input type="text" id="telefono" placeholder="Teléfono">
+            </div>
+
+            <div class="input-group">
+                <input type="email" id="correo" placeholder="Correo Electrónico">
+            </div>
+
+            <div class="input-group">
+                <input type="password" id="password" placeholder="Contraseña">
+            </div>
+
+            <button type="submit">
+                Crear Cuenta
+            </button>
+
+        </form>
+
+        <div id="mensajeRegistro"></div>
+
+    </div>
+
+</section>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
